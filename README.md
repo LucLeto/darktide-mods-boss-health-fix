@@ -1,4 +1,7 @@
 # darktide-mods-boss-health-fix
+
+> **Retired.** Darktide 1.14.0 fixed the boss health bar crash this mod was written for, and every player is on 1.14.0 or later. You can uninstall it. Keep it only if you use RecolorBossHealthBars 2.4 and want to avoid its error spam on leftover boss entries (see [Status in Darktide 1.14.0](#status-in-darktide-1140)). Version 1.0.1 still works on 1.14.0, but the mod gets no further updates.
+
 Boss Health Fix is a small defensive mod for the vanilla boss health bar. Before each update of the bar, it removes boss entries whose boss is already gone. The game itself never removes these entries.
 
 Up to Darktide 1.13.4, such an entry crashed the game, mostly on non-host clients, when several bosses died or despawned in quick succession, for example in late Mortis Trials waves. Up to 1.13.2 the crash read:
@@ -69,14 +72,19 @@ Load order could only matter for a mod that wraps the boss health bar's `update`
 
 Solo Play is not a reliable test, because the host only gets invisible ghost entries from despawns. Join someone else's game as a client and play the late waves of Mortis Trials, or Havoc with the Twins, with several monstrosities alive at once. Disabling the mod in the mod options turns the hook off, which gives you a vanilla control run.
 
-## Removal
+## Retirement
 
-This mod is meant to be temporary. The bug has been reported to Fatshark: [Client crash in Mortis Trials when boss HUD accesses destroyed HuskHealthExtension](https://forums.fatsharkgames.com/t/client-crash-in-mortis-trials-when-boss-hud-accesses-destroyed-huskhealthextension/126442). Hotfix 1.13.3 fixed only the health extension part. Darktide 1.14.0 fixed the crash, but not the stale entries.
+The mod is retired as of Darktide 1.14.0. The bug was reported to Fatshark: [Client crash in Mortis Trials when boss HUD accesses destroyed HuskHealthExtension](https://forums.fatsharkgames.com/t/client-crash-in-mortis-trials-when-boss-hud-accesses-destroyed-huskhealthextension/126442). Hotfix 1.13.3 fixed only the health extension part. Darktide 1.14.0 fixed the crash, but not the stale entries.
 
-On 1.14.0 or later, it is safe to uninstall the mod if you don't use RecolorBossHealthBars and don't mind a rare stale bar. It can be retired for everyone once all of these hold:
+It is safe to uninstall the mod on 1.14.0 or later, because it no longer prevents any crash. What you lose:
+- the cleanup of rare stale bars;
+- with RecolorBossHealthBars 2.4, the protection from its error spam on those entries.
+
+Even that remaining benefit goes away once both of these hold:
 
 1. The game no longer lets a queued boss promote itself while it is being removed, or no longer queues the same boss twice.
 2. RecolorBossHealthBars checks that a boss's health data still exists before reading it.
-3. A client run with many bosses (late Mortis Trials waves or Havoc) shows no `Removing stale` warnings.
+
+If you still get one of the crashes above on 1.14.0 or later, please open an issue with your crash log.
 
 The mod stores no settings or data, so you can simply disable or uninstall it.
