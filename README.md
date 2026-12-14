@@ -1,6 +1,6 @@
 # darktide-mods-boss-health-fix
 
-> **Retired.** Darktide 1.14.0 fixed the boss health bar crash this mod was written for, and every player is on 1.14.0 or later. You can uninstall it. Keep it only if you use RecolorBossHealthBars 2.4 and want to avoid its error spam on leftover boss entries (see [Status in Darktide 1.14.0](#status-in-darktide-1140)). Version 1.0.1 still works on 1.14.0, but the mod gets no further updates.
+> **Retired.** Darktide 1.14.0 fixed the boss health bar crash this mod was written for, and every player is on 1.14.0 or later. You can uninstall it. Keep it only if you use RecolorBossHealthBars 2.4 and want to avoid its error spam on leftover boss entries (see [Status in Darktide 1.14.0](#status-in-darktide-1140)). Version 1.0.2 only brings the in-game description up to date for 1.14.0, with no code changes. After that, the mod gets no further updates.
 
 Boss Health Fix is a small defensive mod for the vanilla boss health bar. Before each update of the bar, it removes boss entries whose boss is already gone. The game itself never removes these entries.
 
